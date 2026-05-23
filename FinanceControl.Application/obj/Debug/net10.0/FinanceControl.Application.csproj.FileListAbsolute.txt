@@ -1,0 +1,15 @@
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\bin\Debug\net10.0\FinanceControl.Application.deps.json
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\bin\Debug\net10.0\FinanceControl.Application.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\bin\Debug\net10.0\FinanceControl.Application.pdb
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\bin\Debug\net10.0\FinanceControl.Domain.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\bin\Debug\net10.0\FinanceControl.Domain.pdb
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.csproj.AssemblyReference.cache
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.AssemblyInfoInputs.cache
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.AssemblyInfo.cs
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.csproj.CoreCompileInputs.cache
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceC.699E4819.Up2Date
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\refint\FinanceControl.Application.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\FinanceControl.Application.pdb
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Application\obj\Debug\net10.0\ref\FinanceControl.Application.dll

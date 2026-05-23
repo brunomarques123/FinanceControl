@@ -1,0 +1,11 @@
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\bin\Debug\net8.0\FinanceControl.Domain.deps.json
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\bin\Debug\net8.0\FinanceControl.Domain.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\bin\Debug\net8.0\FinanceControl.Domain.pdb
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\FinanceControl.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\FinanceControl.Domain.AssemblyInfoInputs.cache
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\FinanceControl.Domain.AssemblyInfo.cs
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\FinanceControl.Domain.csproj.CoreCompileInputs.cache
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\FinanceControl.Domain.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\refint\FinanceControl.Domain.dll
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\FinanceControl.Domain.pdb
+D:\ProjetosC\ProjetoCopilotCadastro\FinanceControl.Domain\obj\Debug\net8.0\ref\FinanceControl.Domain.dll

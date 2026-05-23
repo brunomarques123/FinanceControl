@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "BBRmFbHtP+Q=",
+  "success": true,
+  "projectFilePath": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Application\\FinanceControl.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\welli\\.nuget\\packages\\automapper\\11.0.1\\automapper.11.0.1.nupkg.sha512",
+    "C:\\Users\\welli\\.nuget\\packages\\fluentvalidation\\11.6.0\\fluentvalidation.11.6.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'AutoMapper' 11.0.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Application\\FinanceControl.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Application\\FinanceControl.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

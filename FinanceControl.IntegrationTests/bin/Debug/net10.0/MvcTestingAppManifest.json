@@ -1,0 +1,6 @@
+{
+  "FinanceControl.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Api",
+  "FinanceControl.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Application",
+  "FinanceControl.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Domain",
+  "FinanceControl.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\ProjetosC\\ProjetoCopilotCadastro\\FinanceControl.Infrastructure"
+}
